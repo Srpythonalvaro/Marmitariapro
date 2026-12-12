@@ -1,0 +1,5 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Marmitaria Pro</title><body style="font:16px system-ui;padding:20px">Carregando…
+<script>
+const U='https://nppbakardkbwezalusqv.supabase.co',K='eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im5wcGJha2FyZGtid2V6YWx1c3F2Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTY5NDg1MjYsImV4cCI6MjExMjUyNDUyNn0.Mz7AzDclHbcWFdWW7gz8O_pvbxA__K0svUXzaLzqtSQ';
+fetch(U+'/rest/v1/rpc/mp_app',{method:'POST',headers:{apikey:K,Authorization:'Bearer '+K,'Content-Type':'application/json'},body:'{}'}).then(r=>r.text()).then(t=>{const h=t[0]=='"'?JSON.parse(t):t;if(h.indexOf('<html')<0)throw 0;try{localStorage.setItem('appcache',h)}catch(e){}return h}).catch(()=>localStorage.getItem('appcache')).then(h=>{if(h){document.open();document.write(h);document.close()}else document.body.textContent='Sem conexão com o servidor. Tente de novo.'});
+</script>
